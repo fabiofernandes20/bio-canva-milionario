@@ -26,7 +26,7 @@ try {
   if (/swiftshader|llvmpipe|softpipe|software|basic render/i.test(placa)) {
     renderer.dispose(); canvas.remove();
     palco.classList.add('sem-3d'); revelar();
-    throw new Error('anel 3D desligado: sem placa de vídeo');
+    await new Promise(() => {}); // para aqui, sem erro no console
   }
 }
 
