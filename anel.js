@@ -1,7 +1,7 @@
 // Anel de partículas 3D em volta da foto da Rosana.
 // Adaptado do "elemento 3D" da biblioteca: cores da marca, fundo claro,
 // entrada que revela a foto e reação ao toque/mouse. Sem efeito de rolagem.
-import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.168.0/build/three.module.js';
+import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.168.0/build/three.module.min.js';
 
 const palco = document.getElementById('palco');
 const canvas = document.getElementById('anel');
