@@ -17,6 +17,19 @@ try {
   throw e;
 }
 
+// Aparelho sem placa de vídeo (o 3D seria desenhado pelo processador e travaria
+// a página): usa o anel em CSS no lugar das partículas.
+{
+  const gl = renderer.getContext();
+  const info = gl.getExtension('WEBGL_debug_renderer_info');
+  const placa = info ? String(gl.getParameter(info.UNMASKED_RENDERER_WEBGL)) : '';
+  if (/swiftshader|llvmpipe|softpipe|software|basic render/i.test(placa)) {
+    renderer.dispose(); canvas.remove();
+    palco.classList.add('sem-3d'); revelar();
+    throw new Error('anel 3D desligado: sem placa de vídeo');
+  }
+}
+
 const cfg = {
   pontos: mobile ? 2600 : 5200,
   fios: mobile ? 130 : 240,
