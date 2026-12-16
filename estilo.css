@@ -279,6 +279,8 @@ h2 { margin: 0 0 14px; font: 800 clamp(23px, 6.4vw, 27px)/1.12 var(--titulo); le
 
 .banner { display: block; border-radius: 18px; overflow: hidden; box-shadow: 0 16px 34px -18px rgba(120, 0, 70, .5); transition: transform .3s ease; }
 .banner:hover { transform: scale(1.015); }
+.video + .banner { margin-top: 16px; }
+.banner + .preco { margin-top: 14px; }
 
 .cta {
   display: flex; align-items: center; justify-content: center;
